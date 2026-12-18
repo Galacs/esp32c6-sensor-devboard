@@ -1,5 +1,7 @@
 # ESP32-C6 Sensor-Devboard
 
+*2025-09-07 - 2025-10-07*
+
 ESP32-C6 sensor test board made to test step-down power supply design, wide input AC/DC level shifter, i2c temperature sensors, sdio sdcard and RF circuit (IEEE 802.15.4)
 
 ## IC List
